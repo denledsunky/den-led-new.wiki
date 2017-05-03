@@ -19,3 +19,4 @@ Thứ tự đúng khi thay đèn tuýp truyền thống bằng Đèn Tuýp LED (
 - Lắp bóng tuýp LED vào.
 Các trường hợp đèn tuýp đôi hoặc ba cũng làm theo nguyên tắc tương tự, tắt công tắc trước khi lắp đặt.
 denledsang.vn chúng tôi là thương hiệu uy tin chuyên cung cấp các loại đèn led chất lượng cao như: đèn tuýp led, [đèn LED âm trần](https://denledsunky.blogspot.com/search/label/den-led-am-tran), đèn led ốp trần, ... với giá thành và chất lượng tốt nhất - đem đến sự hài lòng cho khách hàng.
+Nguồn bài viết: [http://denledsunky.blogspot.com/2017/04/huong-dan-lap-dat-bong-den-tuyp-led-nhanh-nhat.html](http://denledsunky.blogspot.com/2017/04/huong-dan-lap-dat-bong-den-tuyp-led-nhanh-nhat.html)
